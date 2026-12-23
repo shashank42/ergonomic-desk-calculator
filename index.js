@@ -5,7 +5,7 @@
  * - ANSI/HFES 100-2007 (Human Factors Engineering of Computer Workstations)
  * - BIFMA G1-2013 (Ergonomics Guideline for Furniture Used in Office Work Spaces)
  * - OSHA Computer Workstations eTool (Monitor & Neutral Working Postures)
- * - Li et al., Sensors (2024), PMID 38793884 (Kitchen counter prep height 200-250 mm below standing elbow)
+ * - Li et al., Sensors (2024), PMID 39517953 (Kitchen counter prep height 200-250 mm below standing elbow)
  *
  * Live interactive visual calculator:
  * https://upwiseposture.com/tools/ergonomic-height-calculator.html

@@ -83,7 +83,7 @@ print("Standing desk: \(specs.standingDeskHeightCm) cm")
 | Standing elbow height | `0.630 × H + S` | ANSI/HFES 100-2007 |
 | Standing desk height | `standingElbow − 2 cm` | OSHA / ANSI neutral wrist typing height |
 | Standing monitor top edge | `0.936 × H + S` | OSHA neutral gaze angle (0° to −10°) |
-| Kitchen prep counter height | `standingElbow − 20 to 25 cm` | Li et al., *Sensors* (2024), [PMID 38793884](https://pubmed.ncbi.nlm.nih.gov/38793884/) |
+| Kitchen prep counter height | `standingElbow − 20 to 25 cm` | Li et al., *Sensors* (2024), [PMID 39517953](https://pubmed.ncbi.nlm.nih.gov/39517953/) |
 
 ## Running tests
 

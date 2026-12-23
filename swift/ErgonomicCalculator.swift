@@ -3,7 +3,7 @@ import Foundation
 /// Anthropometric desk, chair, monitor, and kitchen prep counter height calculator.
 ///
 /// Formulas derived from ANSI/HFES 100-2007, BIFMA G1-2013, OSHA Computer Workstations eTool,
-/// and Li et al., *Sensors* (2024), PMID 38793884.
+/// and Li et al., *Sensors* (2024), PMID 39517953.
 ///
 /// Live interactive version: https://upwiseposture.com/tools/ergonomic-height-calculator.html
 public struct ErgonomicSpecs: Codable, Sendable, Equatable {
