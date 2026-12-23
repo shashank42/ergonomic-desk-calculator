@@ -1,0 +1,46 @@
+{
+  "name": "ergonomic-desk-calculator",
+  "version": "1.0.0",
+  "description": "Zero-dependency ergonomic desk, chair, monitor, and kitchen counter height calculator (JS/TS, CLI, Swift) based on ANSI/HFES 100, BIFMA G1, OSHA, and Li et al. (2024).",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "bin": {
+    "ergo-height": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ergonomics",
+    "desk-height",
+    "standing-desk",
+    "workstation",
+    "posture",
+    "anthropometry",
+    "ansi-hfes-100",
+    "bifma",
+    "osha",
+    "cli",
+    "swift"
+  ],
+  "homepage": "https://upwiseposture.com/tools/ergonomic-height-calculator.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shashank42/ergonomic-desk-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shashank42/ergonomic-desk-calculator/issues"
+  },
+  "author": "Shashank Srivastava <https://upwiseposture.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
